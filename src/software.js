@@ -291,7 +291,10 @@ function softBatch(mesh) {
         b = colb;
       if (!em) {
         let t = ia * 3;
-        nt.fromArray(norm, t).applyNormalMatrix(normalMat);
+        if (mesh.userData.actor) {
+          let v=ib*3, w=ic*3;
+          nt.set(norm[t]+norm[v]+norm[w],norm[t+1]+norm[v+1]+norm[w+1],norm[t+2]+norm[v+2]+norm[w+2]).applyNormalMatrix(normalMat)
+        } else nt.fromArray(norm, t).applyNormalMatrix(normalMat);
         let brightness = max(0, nt.dot(viewLight)),
           up = nt.y * 0.13;
         if (colors) {
@@ -299,7 +302,12 @@ function softBatch(mesh) {
           g = sqrt(colors[t + 1]) * 255;
           b = sqrt(colors[t + 2]) * 255;
         }
-        if (weather === 1) {
+        if (mesh.userData.actor && galleryOpen) {
+          r *= .77 + .36 * brightness + up;
+          g *= .75 + .35 * brightness + up;
+          b *= .76 + .29 * brightness + up;
+          f=0;
+        } else if (weather === 1) {
           r *= 0.74 + up + 0.82 * brightness;
           g *= 0.57 + up + 0.47 * brightness;
           b *= 0.55 + up + 0.14 * brightness;

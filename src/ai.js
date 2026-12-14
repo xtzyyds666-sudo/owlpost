@@ -19,7 +19,7 @@ let api = null,
   nextAside = 0;
 function localPen(id) {
   if (id === 'companion') return person.bond === 'self' ? 'elf' : 'heiress';
-  return Object.hasOwn(correspondents, id) ? id : null;
+  return Object.prototype.hasOwnProperty.call(correspondents, id) ? id : null;
 }
 function closestPen() {
   const id = localPen(nearestAction?.id);

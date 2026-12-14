@@ -1204,3 +1204,9 @@ body.viewing #world{left:0;top:0;pointer-events:none}
 @media(max-width:360px){#extras .hudbtn{min-width:34px;padding-inline:4px}}
 @media(max-height:660px) and (orientation:landscape){#document .docket{display:flex;border:0;padding:0;position:absolute;right:22px;top:20px}#document .docket span{display:none}#document #openCast{padding:3px;font-size:12px}#document .letterTop{justify-content:flex-start}#document.editing .docket{display:none}.resume #openCast{margin-right:32px}}
 @media(max-height:460px){#owl{padding:17px 22px}#dialogue{max-height:23dvh}#owl h2{font-size:18px;margin-bottom:4px}}
+
+#owl button,#owl summary{touch-action:pan-y}
+@media (max-height:660px) and (orientation:landscape){
+ .castHeader{font-size:12px}.castHeader strong{font-size:16px}
+ .resume #document .docket{top:55px;right:25px}
+}

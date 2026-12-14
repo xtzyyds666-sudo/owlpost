@@ -11,7 +11,7 @@ mkdir -p classes apk assets
 cp ../dist/index.html assets/
 "$b/aapt2" compile --dir res -o res.zip
 "$b/aapt2" link -I "$platform" --manifest AndroidManifest.xml -A assets -o unaligned.apk res.zip
-javac -encoding UTF-8 -source 8 -target 8 -bootclasspath "$platform" -d classes MainActivity.java
+javac -encoding UTF-8 --release 8 -classpath "$platform" -d classes MainActivity.java
 "$b/d8" --min-api 26 --lib "$platform" --output apk classes/club/owlpost/mobile/*.class
 (cd apk && zip -q ../unaligned.apk classes.dex)
 "$b/zipalign" -f 4 unaligned.apk aligned.apk

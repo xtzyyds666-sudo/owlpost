@@ -75,9 +75,9 @@ function renderGallery(stamp) {
   const t = stamp / 1000,
     a = W / H,
     landscape = a > 1.4;
-  const y = faceView ? 1.71 : 1.19;
+  const y = faceView ? 1.71 : 1.26;
   portraitEye.aspect = a;
-  const z = faceView ? max(1.88, 1.43 / a) : max(landscape ? 4.62 : 5.1, 2.42 / a);
+  const z = faceView ? max(2.18, 1.59 / a) : max(landscape ? 4.92 : 5.68, 2.42 / a);
   portraitEye.position.set(0, y + 0.12, z);
   portraitEye.lookAt(V(0, y, 0));
   portraitEye.updateProjectionMatrix();
