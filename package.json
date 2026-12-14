@@ -1,0 +1,20 @@
+{
+  "name": "owlpost-journeys",
+  "version": "3.1.0",
+  "private": true,
+  "description": "猫头鹰邮局 · 魔法入学季",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "android:sync": "npm run build && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.7.1",
+    "@capacitor/android": "8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

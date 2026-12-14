@@ -1,0 +1,13 @@
+node_modules/
+android/
+dist/
+*.p12
+*.keystore
+*.jks
+*.apk
+*.idsig
+.env*
+android-shell/assets/
+android-shell/classes/
+android-shell/apk/
+android-shell/res.zip

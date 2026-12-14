@@ -1,0 +1,154 @@
+<div id="extras">
+  <button id="edition" class="hudbtn"><i data-ico="feather"></i><span>世界线</span></button>
+  <button id="profile" class="hudbtn"><i data-ico="crest"></i><span>档案</span></button>
+  <button id="way" class="hudbtn"><i data-ico="map"></i><span>旅行</span></button>
+  <button id="fidelity" class="hudbtn"><i data-ico="quality"></i><span>画质</span></button>
+  <button class="hudbtn" id="aiEntry" aria-label="AI 对话与行动">AI</button>
+</div>
+<button id="gazette" title="打开预言家日报">
+  <i data-ico="press"></i><strong>预言家日报</strong><span id="headline"></span>
+</button>
+<div id="aimHints"></div>
+<div id="reply" role="status"></div>
+<div id="buttons">
+  <button id="dash" class="act" data-hold="Sprint" title="按住冲刺"><i data-ico="fast"></i>冲刺</button>
+  <button id="jump" class="act" title="跳跃"><i data-ico="up"></i>跳跃</button>
+  <button id="rise" class="act" data-hold="Space"><i data-ico="up"></i>上升</button>
+  <button id="fall" class="act" data-hold="KeyC"><i data-ico="down"></i>下降</button>
+  <button id="touchAction" class="act"><i data-ico="hand"></i><span>交互</span></button>
+</div>
+<div id="lookpad"><div></div></div>
+<div id="voyage"></div>
+<div id="enroll" role="dialog" aria-label="魔法部入学档案">
+  <div id="titleplate">
+    <span>H O G W A R T S</span><strong>霍格沃茨</strong>
+    <div class="engraving"><i data-ico="filigree"></i></div>
+    <small>一九九一年 · 秋季入学</small>
+  </div>
+  <div id="document">
+    <div class="paperline"></div>
+    <div class="docket"><span>魔法部 · 新生档案</span><button id="openCast" type="button">✧ 角色图鉴 ›</button></div>
+    <button type="button" id="backGame" aria-label="返回游戏">×</button>
+    <div class="letterTop">
+      <div class="seal"><i data-ico="crest"></i></div>
+      <div>
+        <h1>入学通知书</h1>
+        <small>LETTER OF ADMISSION</small>
+      </div>
+    </div>
+    <div id="intro">
+      <p>亲爱的新生，</p>
+      <p>你的名字已写进准入之书。请选定一条世界线，在九月一日踏上前往霍格沃茨的旅程。</p>
+      <div class="choiceTitle"><em></em>选择世界线<em></em></div>
+      <div id="lines">
+        <button data-line="0">
+          <span><i data-ico="ticket"></i></span>
+          <div>特快奇遇<small>成为新生，赴约九又四分之三站台</small></div>
+          <b></b>
+        </button>
+        <button data-line="1">
+          <span><i data-ico="feather"></i></span>
+          <div>自定义巫师<small>填写家族来历，选择学院和魔杖</small></div>
+          <b></b>
+        </button>
+        <button data-line="2">
+          <span><i data-ico="snake"></i></span>
+          <div>马尔福大小姐<small>银绿家徽下的继承人、同伴与宿敌</small></div>
+          <b></b>
+        </button>
+      </div>
+    </div>
+    <form id="identity" hidden>
+      <div class="stepTitle">
+        <button type="button" id="backLines">‹ 世界线</button><strong id="editing"></strong>
+      </div>
+      <div class="fields">
+        <label id="bondField" class="wide"
+          >扮演身份<select id="bond">
+            <option value="self">扮演大小姐 · 薇蕾塔·马尔福</option>
+            <option value="friend">自定义巫师 · 大小姐是我的同伴</option>
+            <option value="rival">自定义巫师 · 大小姐是我的宿敌</option>
+          </select></label
+        >
+        <label>名字<input id="given" required maxlength="18" autocomplete="off" /></label
+        ><label>姓氏<input id="family" required maxlength="18" autocomplete="off" /></label>
+        <label
+          >学院与长袍<select id="house">
+            <option>格兰芬多</option>
+            <option>赫奇帕奇</option>
+            <option>拉文克劳</option>
+            <option>斯莱特林</option>
+          </select></label
+        >
+        <label
+          >血统出身<select id="blood">
+            <option>纯血</option>
+            <option>混血</option>
+            <option>麻瓜出身</option>
+          </select></label
+        >
+        <label
+          >魔杖木材<select id="timber">
+            <option>白蜡木</option>
+            <option>黑檀木</option>
+            <option>山楂木</option>
+            <option>柳木</option>
+            <option>冷杉木</option>
+            <option>冬青木</option>
+          </select></label
+        >
+        <label
+          >杖芯<select id="core">
+            <option>独角兽毛</option>
+            <option>龙心弦</option>
+            <option>凤凰羽毛</option>
+          </select></label
+        >
+        <label>父亲姓名<input id="father" maxlength="26" autocomplete="off" /></label
+        ><label>母亲姓名<input id="mother" maxlength="26" autocomplete="off" /></label>
+        <label class="wide">家庭背景<textarea id="bio" rows="2" maxlength="200"></textarea></label>
+        <div class="wide previewRobe">
+          <div id="mini"></div>
+          <div id="look"></div>
+        </div>
+      </div>
+    </form>
+    <button class="primary" id="enter"><i data-ico="wing"></i><span>接受邀请</span></button>
+    <div class="remember" id="savedLine">档案与探索进度将保存在本机</div>
+  </div>
+</div>
+<section id="gallery" aria-label="角色图鉴">
+ <div class="castHeader"><small>角色图鉴　/　<span id="castPage"></span></small>
+ <strong id="castName"></strong><span id="castTitle"></span></div>
+ <button id="exitCast" aria-label="关闭图鉴">×</button>
+ <button id="prevCast" aria-label="上一位">‹</button><button id="nextCast" aria-label="下一位">›</button>
+ <div class="castFoot"><div>左右滑动旋转</div><button id="zoomCast">看近景</button><button id="waveCast">打招呼</button></div>
+</section>
+<section id="book"  class="panel">
+  <button class="close" aria-label="关闭">×</button>
+  <h2 id="bookTitle"></h2>
+  <div id="bodyText"></div>
+  <div class="options" id="options"></div>
+</section>
+<section id="owl" class="panel" aria-label="AI 对话与行动">
+ <button class="close" aria-label="关闭 AI 对话">×</button>
+ <h2>猫头鹰信笺</h2>
+ <div class="penrow"><select id="pen" aria-label="对话角色">
+  <option value="guide">接引员 · 米拉</option><option value="porter">特快乘务员</option><option value="student">记录员 · 艾松</option><option value="ranger">林地管理员</option><option value="wizard">学院巫师</option><option value="heiress">薇蕾塔·马尔福</option><option value="elf">精灵 · 提尔</option>
+ </select>
+ <button id="eraseChat">清空对话</button></div>
+ <div class="penrow"><p id="aiStatus" role="status"></p><button id="aiWait" hidden>取消</button></div>
+ <details id="settings">
+  <summary>接口设置</summary>
+  <p>使用支持跨域的 Chat Completions 接口。建议通过自己的网关保管服务商密钥，仅在这里填写临时令牌。</p>
+  <label>HTTPS 地址<input type="url" id="apiURL" placeholder="https://你的网关/v1" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+  <label>模型名称<input id="apiModel" placeholder="填写网关支持的模型 ID" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120"></label>
+  <label>授权令牌 / API Key<input id="apiKey" type="password" placeholder="仅保留在本页内存，按需填写" autocomplete="new-password" spellcheck="false"></label>
+  <p>测试会发送一句问候。连接后，和角色交谈会调用所填服务，发送游戏姓名、学院、世界线、关系、地点、目标及该角色最近 6 条消息。调用可能计费。</p>
+  <div class="penrow"><button id="apiTest" class="inkBtn">测试并连接</button><button id="apiOff">断开并清除授权</button></div>
+ </details>
+ <div id="dialogue" aria-live="polite"></div>
+ <textarea rows="2" aria-label="消息" id="letterBox" maxlength="550" placeholder="写一句话，或描述你要做的动作…"></textarea>
+ <div class="penrow"><button id="say" class="inkBtn">说话</button><button id="act">行动</button><button id="promptPen">让对方行动</button></div>
+ <label class="autoLabel"><input type="checkbox" id="autoPen"> 附近角色主动行动，每次开启最多 5 条</label>
+</section>

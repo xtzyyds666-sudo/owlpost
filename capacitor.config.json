@@ -1,0 +1,14 @@
+{
+  "appId": "club.owlpost.schooljourney",
+  "appName": "霍格沃茨入学季",
+  "webDir": "dist",
+  "backgroundColor": "#0c192b",
+  "server": {
+    "androidScheme": "https",
+    "hostname": "localhost"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
